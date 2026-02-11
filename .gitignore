@@ -1,0 +1,40 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+/dist
+/build
+*.o
+*.pyc
+*.pyo
+*.pyd
+
+# Dependencies
+/node_modules
+/venv
+__pycache__/
+
+# Editor/IDE specific files
+.idea/
+.vscode/
+*.swp
+*.bak
+*.swo
+
+# Log files
+*.log
+log/
+
+# Temporary files
+*.tmp
+temp/
+
+# Environment variables
+.env
+.flaskenv
+
+# Gemini CLI specific
+.gemini-cli-history
+.gemini-cli-state.json
+*.skill
